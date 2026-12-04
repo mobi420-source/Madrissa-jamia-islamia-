@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرسہ جامعہ اسلامیہ | دینی و عصری علوم کا مرکز</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Noto Nastaliq Urdu & Noto Sans Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Sans+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            850: '#064e3b',
+                            900: '#043927',
+                            950: '#022c22',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        },
+                        cream: {
+                            50: '#fafaf9',
+                            100: '#f5f5f4',
+                        }
+                    },
+                    fontFamily: {
+                        nastaliq: ['"Noto Nastaliq Urdu"', 'serif'],
+                        sansUrdu: ['"Noto Sans Urdu"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS for Islamic Geometric Patterns & Nastaliq Line-Height Balance -->
+    <style>
+        body {
+            font-family: 'Noto Sans Urdu', sans-serif;
+            background-color: #fafaf9;
+            color: #1c1917;
+            overflow-x: hidden;
+        }
+
+        .font-nastaliq {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            line-height: 2.2 !important;
+        }
+
+        /* Subtle Islamic Geometric Pattern Overlay */
+        .islamic-pattern {
+            background-color: #064e3b;
+            background-image: 
+                radial-gradient(circle at 100% 150%, #064e3b 24%, #047857 25%, #047857 28%, #064e3b 29%, #064e3b 36%, #047857 36%, #047857 40%, transparent 40%, transparent),
+                radial-gradient(circle at 0 150%, #064e3b 24%, #047857 25%, #047857 28%, #064e3b 29%, #064e3b 36%, #047857 36%, #047857 40%, transparent 40%, transparent),
+                radial-gradient(circle at 50% 100%, #047857 10%, #064e3b 11%, #064e3b 23%, #047857 24%, #047857 30%, #064e3b 31%, #064e3b 43%, #047857 44%, #047857 50%, #064e3b 51%, #064e3b 63%, #047857 64%, #047857 71%, transparent 71%, transparent),
+                radial-gradient(circle at 100% 50%, #047857 5%, #064e3b 6%, #064e3b 15%, #047857 16%, #047857 20%, #064e3b 21%, #064e3b 30%, #047857 31%, #047857 35%, #064e3b 36%, #064e3b 45%, #047857 46%, #047857 49%, transparent 50%, transparent),
+                radial-gradient(circle at 0 50%, #047857 5%, #064e3b 6%, #064e3b 15%, #047857 16%, #047857 20%, #064e3b 21%, #064e3b 30%, #047857 31%, #047857 35%, #064e3b 36%, #064e3b 45%, #047857 46%, #047857 49%, transparent 50%, transparent);
+            background-size: 80px 40px;
+        }
+
+        .islamic-border-top {
+            border-top: 4px solid #d97706;
+            position: relative;
+        }
+
+        .gold-divider {
+            height: 3px;
+            width: 80px;
+            background: linear-gradient(90deg, transparent, #d97706, transparent);
+            margin: 0.75rem auto;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f5f5f4;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #064e3b;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d97706;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-emerald-800 selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-emerald-950 text-amber-200 text-xs sm:text-sm py-2 px-4 border-b border-emerald-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-star-and-crescent text-amber-400"></i>
+                <span>نئے تعلیمی سال کے داخلے جاری ہیں — محدود نشستیں دستیاب ہیں</span>
+            </div>
+            <div class="flex items-center gap-4 text-emerald-100">
+                <a href="tel:+923234441887" dir="ltr" class="hover:text-amber-300 transition-colors"><i class="fa-solid fa-phone text-amber-400 ml-1"></i> +92 323 4441887</a>
+                <span class="hidden md:inline">|</span>
+                <span class="hidden md:inline"><i class="fa-solid fa-clock text-amber-400 ml-1"></i> اوقاتِ دفتر: صبح 8:00 تا شام 5:00 بجے</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-md border-b border-amber-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Brand Logo & Name -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-850 text-amber-400 flex items-center justify-center shadow-lg border-2 border-amber-500/50 group-hover:scale-105 transition-transform">
+                        <!-- Custom Islamic Arch & Book SVG Icon -->
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L4 7v13h16V7l-8-5z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6c-2.5 0-4 1.5-4 4v10h8V10c0-2.5-1.5-4-4-4z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8 14h8" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-nastaliq text-xl sm:text-2xl font-bold text-emerald-900 leading-none">مدرسہ جامعہ اسلامیہ</h1>
+                        <p class="text-[11px] sm:text-xs text-amber-700 font-medium mt-1">مرکزِ علومِ اسلامیہ و تربیت</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-stone-700 font-semibold text-base">
+                    <a href="#about" class="hover:text-emerald-800 transition-colors py-2 border-b-2 border-transparent hover:border-amber-500">ہمارے بارے میں</a>
+                    <a href="#departments" class="hover:text-emerald-800 transition-colors py-2 border-b-2 border-transparent hover:border-amber-500">شعبہ جات و نصاب</a>
+                    <a href="#features" class="hover:text-emerald-800 transition-colors py-2 border-b-2 border-transparent hover:border-amber-500">خصوصیات</a>
+                    <a href="#timings" class="hover:text-emerald-800 transition-colors py-2 border-b-2 border-transparent hover:border-amber-500">اوقاتِ کار</a>
+                    <a href="#contact" class="hover:text-emerald-800 transition-colors py-2 border-b-2 border-transparent hover:border-amber-500">رابطہ کریں</a>
+                </nav>
+
+                <!-- CTA Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#admission" class="hidden sm:inline-flex items-center gap-2 bg-emerald-850 hover:bg-emerald-800 text-white font-semibold px-5 py-2.5 rounded-xl shadow-md hover:shadow-lg transition-all border border-amber-400/40">
+                        <i class="fa-solid fa-file-signature text-amber-400"></i>
+                        <span>آن لائن داخلہ</span>
+                    </a>
+                    
+                    <!-- Hamburger Menu Button -->
+                    <button id="mobile-menu-btn" aria-label="مینیو کھولیں" class="lg:hidden p-2.5 rounded-xl text-emerald-900 hover:bg-emerald-50 border border-emerald-200 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-stone-200 shadow-xl">
+            <div class="px-4 pt-3 pb-6 space-y-2">
+                <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-stone-800 hover:bg-emerald-50 hover:text-emerald-800">ہمارے بارے میں</a>
+                <a href="#departments" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-stone-800 hover:bg-emerald-50 hover:text-emerald-800">شعبہ جات و نصاب</a>
+                <a href="#features" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-stone-800 hover:bg-emerald-50 hover:text-emerald-800">خصوصیات</a>
+                <a href="#timings" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-stone-800 hover:bg-emerald-50 hover:text-emerald-800">اوقاتِ کار</a>
+                <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-stone-800 hover:bg-emerald-50 hover:text-emerald-800">رابطہ کریں</a>
+                <div class="pt-2">
+                    <a href="#admission" class="mobile-link flex justify-center items-center gap-2 w-full bg-emerald-850 text-white font-semibold px-5 py-3 rounded-xl shadow">
+                        <i class="fa-solid fa-file-signature text-amber-400"></i>
+                        <span>آن لائن داخلہ فارم پر جائیں</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative islamic-pattern text-white overflow-hidden">
+        <!-- Dark Gradient Overlay for high text contrast -->
+        <div class="absolute inset-0 bg-gradient-to-b from-emerald-950/90 via-emerald-900/85 to-emerald-950/95"></div>
+        
+        <!-- Decorative Corner Arches -->
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 lg:py-32 text-center">
+            
+            <!-- Islamic Greeting Badge -->
+            <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-emerald-950/80 border border-amber-400/50 text-amber-300 text-sm sm:text-base font-medium mb-6 shadow-lg">
+                <span>السلام علیکم ورحمۃ اللہ وبرکاتہ</span>
+            </div>
+
+            <!-- Main Institution Title -->
+            <h1 class="font-nastaliq text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 drop-shadow-md">
+                مدرسہ جامعہ اسلامیہ
+            </h1>
+
+            <!-- Tagline -->
+            <p class="font-nastaliq text-xl sm:text-2xl md:text-3xl text-amber-300 max-w-3xl mx-auto mb-6">
+                دینی و عصری علوم کا حسین امتزاج — کردار سازی اور علم کی روشنی
+            </p>
+
+            <!-- Sub-description -->
+            <p class="text-emerald-100/90 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed mb-10">
+                قرآن و سنت کی مستند تعلیم، اخلاقی و روحانی تربیت اور جدید دور کے تقاضوں سے ہم آہنگ تعلیمی ماحول، جہاں نئی نسل کو علم و عمل کے نور سے آراستہ کیا جاتا ہے۔
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#admission" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold text-lg px-8 py-4 rounded-2xl shadow-xl hover:shadow-amber-500/20 transition-all transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-pen-to-square"></i>
+                    <span>آن لائن داخلہ لیں</span>
+                </a>
+                <a href="#departments" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white border border-white/30 font-semibold text-lg px-8 py-4 rounded-2xl transition-all">
+                    <i class="fa-solid fa-book-open text-amber-400"></i>
+                    <span>نصاب دیکھیں</span>
+                </a>
+            </div>
+
+            <!-- Quranic Verse Banner at bottom of Hero -->
+            <div class="mt-16 pt-8 border-t border-emerald-700/50 max-w-3xl mx-auto">
+                <p class="text-amber-300/95 text-xl sm:text-2xl font-serif mb-2" dir="rtl">
+                    ﴿ وَقُل رَّبِّ زِدْنِي عِلْمًا ﴾
+                </p>
+                <p class="text-emerald-200 text-sm sm:text-base">
+                    ترجمہ: اور دعا کیجیے کہ اے میرے رب! میرے علم میں اضافہ فرما۔ (سورۃ طٰہٰ: 114)
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section (تعارف و مقاصد) -->
+    <section id="about" class="py-20 bg-white islamic-border-top">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Text Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-amber-700 font-bold text-sm bg-amber-50 px-4 py-1.5 rounded-full border border-amber-200">
+                        <i class="fa-solid fa-mosque"></i>
+                        <span>تعارف و مقاصد</span>
+                    </div>
+                    
+                    <h2 class="font-nastaliq text-3xl sm:text-4xl font-bold text-emerald-900">
+                        علمِ نافع، پاکیزہ کردار اور روشن مستقبل کی ضمانت
+                    </h2>
+                    
+                    <p class="text-stone-600 text-base sm:text-lg leading-loose">
+                        <strong>مدرسہ جامعہ اسلامیہ</strong> ایک مثالی دینی و تعلیمی ادارہ ہے جس کا قیام اس عظیم مقصد کے تحت عمل میں لایا گیا کہ نئی نسل کو قرآنِ مجید، احادیثِ مبارکہ اور فقہِ اسلامی کی مستند تعلیم کے ساتھ ساتھ عصری علوم سے بھی آراستہ کیا جائے۔
+                    </p>
+                    
+                    <p class="text-stone-600 text-base sm:text-lg leading-loose">
+                        ہمارا ماننا ہے کہ حقیقی کامیابی علم اور عمل کے امتزاج میں پنہاں ہے۔ یہاں انتہائی پُرسکون، باادب اور روحانی ماحول میں جید و مستند اساتذہ کرام کی زیرِ نگرانی طلباء کی اخلاقی، فکری اور عملی تربیت پر خصوصی توجہ دی جاتی ہے۔
+                    </p>
+
+                    <!-- Core Pillars Checklist -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-3 bg-cream-50 p-4 rounded-xl border border-stone-200/80">
+                            <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-emerald-950">تجوید و حفظِ قرآن</h4>
+                                <p class="text-sm text-stone-600 mt-1">مستند قراء کرام کی نگرانی میں درست مخارج کے ساتھ تعلیم</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 bg-cream-50 p-4 rounded-xl border border-stone-200/80">
+                            <div class="w-8 h-8 rounded-lg bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-emerald-950">کردار سازی و تربیت</h4>
+                                <p class="text-sm text-stone-600 mt-1">سنتِ نبوی ﷺ کے مطابق روزمرہ آداب اور اخلاقی تربیت</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistics & Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-emerald-900 rounded-3xl p-8 text-white shadow-2xl relative overflow-hidden border-2 border-amber-500/30">
+                        <!-- Subtle Decorative Circle -->
+                        <div class="absolute -top-16 -left-16 w-48 h-48 bg-emerald-800 rounded-full opacity-50"></div>
+                        <div class="absolute -bottom-16 -right-16 w-48 h-48 bg-amber-500/10 rounded-full"></div>
+                        
+                        <div class="relative z-10">
+                            <h3 class="font-nastaliq text-2xl sm:text-3xl font-bold text-amber-300 text-center mb-2">
+                                تعلیمی سفر کے سنگِ میل
+                            </h3>
+                            <div class="gold-divider mb-8"></div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
+                                <!-- Stat 1 -->
+                                <div class="bg-emerald-950/70 backdrop-blur-sm border border-emerald-700/60 p-5 rounded-2xl flex items-center gap-4">
+                                    <div class="w-14 h-14 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-2xl shrink-0">
+                                        <i class="fa-solid fa-user-graduate"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-3xl font-bold text-white" dir="ltr">+500</div>
+                                        <div class="text-emerald-200 text-sm font-medium mt-0.5">زیرِ تعلیم طلباء و طالبات</div>
+                                    </div>
+                                </div>
+
+                                <!-- Stat 2 -->
+                                <div class="bg-emerald-950/70 backdrop-blur-sm border border-emerald-700/60 p-5 rounded-2xl flex items-center gap-4">
+                                    <div class="w-14 h-14 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-2xl shrink-0">
+                                        <i class="fa-solid fa-chalkboard-user"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-3xl font-bold text-white" dir="ltr">+25</div>
+                                        <div class="text-emerald-200 text-sm font-medium mt-0.5">مستند علماء، قراء اور ماہر اساتذہ</div>
+                                    </div>
+                                </div>
+
+                                <!-- Stat 3 -->
+                                <div class="bg-emerald-950/70 backdrop-blur-sm border border-emerald-700/60 p-5 rounded-2xl flex items-center gap-4 sm:col-span-2 lg:col-span-1">
+                                    <div class="w-14 h-14 rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-2xl shrink-0">
+                                        <i class="fa-solid fa-award"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-3xl font-bold text-white" dir="ltr">+15</div>
+                                        <div class="text-emerald-200 text-sm font-medium mt-0.5">سالہ شاندار دینی و تعلیمی خدمات</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Mohtamim / Principal Message Card (پیغامِ مہتمم جامعہ) -->
+            <div class="mt-16 bg-gradient-to-l from-emerald-950 via-emerald-900 to-emerald-950 rounded-3xl p-8 sm:p-10 text-white shadow-2xl border-2 border-amber-500/40 relative overflow-hidden">
+                <!-- Decorative Quotes Icon -->
+                <div class="absolute top-6 left-8 text-amber-400/10 text-7xl sm:text-8xl pointer-events-none">
+                    <i class="fa-solid fa-quote-left"></i>
+                </div>
+
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Mohtamim Identity Badge -->
+                    <div class="lg:col-span-4 flex flex-col items-center text-center lg:border-l lg:border-emerald-700/60 lg:pl-8">
+                        <div class="w-24 h-24 rounded-full bg-emerald-800 border-4 border-amber-400 flex items-center justify-center text-amber-300 text-4xl shadow-xl mb-4">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <span class="inline-block bg-amber-500/20 text-amber-300 border border-amber-400/40 text-xs font-bold px-3.5 py-1 rounded-full mb-2">
+                            سربراہِ ادارہ
+                        </span>
+                        <h3 class="font-nastaliq text-2xl sm:text-3xl font-bold text-white">
+                            حافظ مبشر حسین
+                        </h3>
+                        <p class="text-amber-300 text-sm sm:text-base font-semibold mt-1">
+                            مہتمم جامعہ — مدرسہ جامعہ اسلامیہ
+                        </p>
+                    </div>
+
+                    <!-- Mohtamim Welcome Message -->
+                    <div class="lg:col-span-8 space-y-4 text-center lg:text-right">
+                        <div class="inline-flex items-center gap-2 text-amber-300 font-bold text-sm">
+                            <i class="fa-solid fa-feather-pointed"></i>
+                            <span>پیغامِ مہتمم جامعہ برائے طلباء و والدین</span>
+                        </div>
+                        <h4 class="font-nastaliq text-xl sm:text-2xl text-emerald-100 font-semibold">
+                            "ہمارا عزم ایک ایسی نسل کی تعمیر ہے جو قرآن و سنت کے نور سے منور اور جدید علوم سے آراستہ ہو۔"
+                        </h4>
+                        <p class="text-emerald-100/90 text-sm sm:text-base leading-loose">
+                            محترم والدین اور عزیز طلباء! <strong>مدرسہ جامعہ اسلامیہ</strong> میں خوش آمدید۔ دینی تعلیم ہر مسلمان کی بنیادی ضرورت ہے، اور ہماری یہ مخلصانہ کوشش ہے کہ یہاں زیرِ تعلیم بچوں کو انتہائی شفیق، محفوظ اور روحانی ماحول میں معیاری دینی و عصری تعلیم فراہم کی جائے۔ ہم والدین کے اعتماد کو اپنی امانت سمجھتے ہوئے طلباء کی علمی قابلیت کے ساتھ ساتھ ان کے اخلاق و کردار کو سنوارنے کے لیے ہمہ وقت کوشاں ہیں۔
+                        </p>
+                        <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs sm:text-sm text-amber-200/90">
+                            <span><i class="fa-solid fa-signature ml-1 text-amber-400"></i> منجانب: <strong>حافظ مبشر حسین</strong> (مہتمم جامعہ)</span>
+                            <span class="hidden sm:inline">|</span>
+                            <a href="tel:+923234441887" class="inline-flex items-center gap-1.5 text-white hover:text-amber-300 transition-colors">
+                                <i class="fa-solid fa-phone-volume text-amber-400"></i>
+                                <span>براہِ راست رابطہ: <strong dir="ltr">+92 323 4441887</strong></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Departments & Courses Section (شعبہ جات و نصاب) -->
+    <section id="departments" class="py-20 bg-cream-100 border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-amber-700 font-bold text-sm bg-amber-100/80 px-4 py-1.5 rounded-full border border-amber-300/60">
+                    تعلیمی پروگرامز
+                </span>
+                <h2 class="font-nastaliq text-3xl sm:text-4xl md:text-5xl font-bold text-emerald-950 mt-4">
+                    شعبہ جات و نصابِ تعلیم
+                </h2>
+                <div class="gold-divider"></div>
+                <p class="text-stone-600 text-base sm:text-lg mt-4">
+                    مختلف عمر کے طلباء کی تعلیمی ضروریات کو مدنظر رکھتے ہوئے جامع اور منظم شعبہ جات قائم کیے گئے ہیں۔
+                </p>
+            </div>
+
+            <!-- Courses Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Nazra Quran -->
+                <div class="bg-white rounded-3xl p-7 shadow-md hover:shadow-xl transition-all border border-stone-200/80 hover:border-amber-400 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-800 group-hover:bg-emerald-850 group-hover:text-amber-400 transition-colors flex items-center justify-center text-2xl mb-6 border border-emerald-200">
+                            <i class="fa-solid fa-book-quran"></i>
+                        </div>
+                        <h3 class="font-nastaliq text-2xl font-bold text-emerald-950 mb-3">
+                            شعبہ ناظرہ قرآن مجید
+                        </h3>
+                        <p class="text-stone-600 text-base leading-relaxed mb-5">
+                            ابتدائی نورانی قاعدہ سے لے کر مکمل قرآنِ مجید کو درست مخارج اور بنیادی قواعدِ تجوید کے ساتھ روانی سے پڑھنے کی خصوصی تربیت۔
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm">
+                        <span class="text-emerald-800 font-semibold"><i class="fa-regular fa-clock ml-1 text-amber-600"></i> دورانیہ: 2 تا 3 سال</span>
+                        <a href="#admission" onclick="selectCourse('شعبہ ناظرہ قرآن مجید')" class="text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1">
+                            <span>داخلہ لیں</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Hifz-ul-Quran -->
+                <div class="bg-white rounded-3xl p-7 shadow-md hover:shadow-xl transition-all border border-stone-200/80 hover:border-amber-400 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-800 group-hover:bg-emerald-850 group-hover:text-amber-400 transition-colors flex items-center justify-center text-2xl mb-6 border border-emerald-200">
+                            <i class="fa-solid fa-star-and-crescent"></i>
+                        </div>
+                        <h3 class="font-nastaliq text-2xl font-bold text-emerald-950 mb-3">
+                            شعبہ حفظ القرآن الکریم
+                        </h3>
+                        <p class="text-stone-600 text-base leading-relaxed mb-5">
+                            ماہر اور تجربہ کار حفاظِ کرام کی زیرِ نگرانی مکمل قرآنِ مجید کا حفظ، روزانہ سبق، سبقی اور منزل کی پختہ دہرائی کا منظم نظام۔
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm">
+                        <span class="text-emerald-800 font-semibold"><i class="fa-regular fa-clock ml-1 text-amber-600"></i> دورانیہ: 3 تا 4 سال</span>
+                        <a href="#admission" onclick="selectCourse('شعبہ حفظ القرآن الکریم')" class="text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1">
+                            <span>داخلہ لیں</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Dars-e-Nizami -->
+                <div class="bg-white rounded-3xl p-7 shadow-md hover:shadow-xl transition-all border border-stone-200/80 hover:border-amber-400 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-800 group-hover:bg-emerald-850 group-hover:text-amber-400 transition-colors flex items-center justify-center text-2xl mb-6 border border-emerald-200">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="font-nastaliq text-2xl font-bold text-emerald-950 mb-3">
+                            شعبہ درسِ نظامی (عالم کورس)
+                        </h3>
+                        <p class="text-stone-600 text-base leading-relaxed mb-5">
+                            تفسیر، حدیث، اصولِ حدیث، فقہ، اصولِ فقہ، عربی ادب، صرف و نحو اور منطق و عقائد کا مستند و جامع نصاب برائے طلباء۔
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm">
+                        <span class="text-emerald-800 font-semibold"><i class="fa-regular fa-clock ml-1 text-amber-600"></i> دورانیہ: 8 سال (مکمل)</span>
+                        <a href="#admission" onclick="selectCourse('شعبہ درسِ نظامی (عالم کورس)')" class="text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1">
+                            <span>داخلہ لیں</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4: Tajweed & Qira'at -->
+                <div class="bg-white rounded-3xl p-7 shadow-md hover:shadow-xl transition-all border border-stone-200/80 hover:border-amber-400 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-800 group-hover:bg-emerald-850 group-hover:text-amber-400 transition-colors flex items-center justify-center text-2xl mb-6 border border-emerald-200">
+                            <i class="fa-solid fa-microphone-lines"></i>
+                        </div>
+                        <h3 class="font-nastaliq text-2xl font-bold text-emerald-950 mb-3">
+                            شعبہ تجوید و قرات
+                        </h3>
+                        <p class="text-stone-600 text-base leading-relaxed mb-5">
+                            حفاظ اور علماء کے لیے علمِ تجوید کے دقیق قواعد، لحنِ جلی و خفی سے بچاؤ اور قراتِ سبعہ و عشرہ کی عملی مشق۔
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm">
+                        <span class="text-emerald-800 font-semibold"><i class="fa-regular fa-clock ml-1 text-amber-600"></i> دورانیہ: 1 تا 2 سال</span>
+                        <a href="#admission" onclick="selectCourse('شعبہ تجوید و قرات')" class="text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1">
+                            <span>داخلہ لیں</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 5: Modern Education -->
+                <div class="bg-white rounded-3xl p-7 shadow-md hover:shadow-xl transition-all border border-stone-200/80 hover:border-amber-400 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-800 group-hover:bg-emerald-850 group-hover:text-amber-400 transition-colors flex items-center justify-center text-2xl mb-6 border border-emerald-200">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="font-nastaliq text-2xl font-bold text-emerald-950 mb-3">
+                            عصری تعلیم (اسکول و کمپیوٹر)
+                        </h3>
+                        <p class="text-stone-600 text-base leading-relaxed mb-5">
+                            حفظ اور درسِ نظامی کے طلباء کے لیے میٹرک تک عصری تعلیم، انگریزی بول چال، ریاضی، بنیادی سائنس اور کمپیوٹر کورسز۔
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm">
+                        <span class="text-emerald-800 font-semibold"><i class="fa-regular fa-clock ml-1 text-amber-600"></i> پرائمری تا میٹرک</span>
+                        <a href="#admission" onclick="selectCourse('عصری تعلیم (اسکول و کمپیوٹر)')" class="text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1">
+                            <span>داخلہ لیں</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 6: Short Courses -->
+                <div class="bg-white rounded-3xl p-7 shadow-md hover:shadow-xl transition-all border border-stone-200/80 hover:border-amber-400 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-800 group-hover:bg-emerald-850 group-hover:text-amber-400 transition-colors flex items-center justify-center text-2xl mb-6 border border-emerald-200">
+                            <i class="fa-solid fa-clock-rotate-left"></i>
+                        </div>
+                        <h3 class="font-nastaliq text-2xl font-bold text-emerald-950 mb-3">
+                            شارٹ کورسز (برائے طلباء و بالغان)
+                        </h3>
+                        <p class="text-stone-600 text-base leading-relaxed mb-5">
+                            اسکول و کالج کے طلباء اور ملازمت پیشہ افراد کے لیے شام کے اوقات میں بنیادی دینی مسائل، نماز، مسنون دعائیں اور فہمِ قرآن کورسز۔
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-stone-100 flex items-center justify-between text-sm">
+                        <span class="text-emerald-800 font-semibold"><i class="fa-regular fa-clock ml-1 text-amber-600"></i> دورانیہ: 3 تا 6 ماہ</span>
+                        <a href="#admission" onclick="selectCourse('شارٹ کورسز (برائے طلباء و بالغان)')" class="text-amber-700 hover:text-amber-800 font-bold flex items-center gap-1">
+                            <span>داخلہ لیں</span>
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Salient Features Section (خصوصیات) -->
+    <section id="features" class="py-20 bg-white border-t border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-amber-700 font-bold text-sm bg-amber-50 px-4 py-1.5 rounded-full border border-amber-200">
+                    ہماری انفرادیت
+                </span>
+                <h2 class="font-nastaliq text-3xl sm:text-4xl font-bold text-emerald-950 mt-4">
+                    مدرسہ جامعہ اسلامیہ کی نمایاں خصوصیات
+                </h2>
+                <div class="gold-divider"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="p-6 rounded-2xl bg-cream-50 border border-stone-200/90 text-center hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-emerald-850 text-amber-400 flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h4 class="font-bold text-lg text-emerald-950 mb-2">شفقت بھرا ماحول</h4>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        جسمانی سزا سے پاک، محبت اور حوصلہ افزائی پر مبنی تعلیمی و تربیتی ماحول۔
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="p-6 rounded-2xl bg-cream-50 border border-stone-200/90 text-center hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-emerald-850 text-amber-400 flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-bed"></i>
+                    </div>
+                    <h4 class="font-bold text-lg text-emerald-950 mb-2">معیاری دارالاقامہ</h4>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        بیرونِ شہر سے آنے والے طلباء کے لیے صاف ستھری رہائش اور متوازن کھانے کا بہترین انتظام۔
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="p-6 rounded-2xl bg-cream-50 border border-stone-200/90 text-center hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-emerald-850 text-amber-400 flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-book-open-reader"></i>
+                    </div>
+                    <h4 class="font-bold text-lg text-emerald-950 mb-2">وسیع کتب خانہ</h4>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        تفسیر، حدیث، فقہ اور تاریخ کی نادر و نایاب کتابوں پر مشتمل وسیع لائبریری۔
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="p-6 rounded-2xl bg-cream-50 border border-stone-200/90 text-center hover:shadow-md transition-shadow">
+                    <div class="w-14 h-14 mx-auto rounded-full bg-emerald-850 text-amber-400 flex items-center justify-center text-xl mb-4 shadow">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+                    <h4 class="font-bold text-lg text-emerald-950 mb-2">ماہانہ تعلیمی رپورٹ</h4>
+                    <p class="text-sm text-stone-600 leading-relaxed">
+                        والدین کو بچوں کی حاضری اور تعلیمی کارکردگی سے باخبر رکھنے کے لیے باقاعدہ جائزہ۔
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Schedule / Timings Section (اوقاتِ کار) -->
+    <section id="timings" class="py-20 bg-emerald-950 text-white relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center mb-12">
+                <span class="text-amber-300 font-semibold text-sm bg-emerald-900 px-4 py-1.5 rounded-full border border-amber-500/40">
+                    نظم و ضبط
+                </span>
+                <h2 class="font-nastaliq text-3xl sm:text-4xl font-bold text-white mt-4">
+                    روزانہ کے تعلیمی اوقاتِ کار
+                </h2>
+                <div class="gold-divider"></div>
+                <p class="text-emerald-200 text-base mt-3">
+                    طلباء کے وقت کی قدر کرتے ہوئے پورے دن کا منظم تعلیمی نظام الاوقات
+                </p>
+            </div>
+
+            <!-- Responsive Table Container -->
+            <div class="bg-emerald-900/80 backdrop-blur-md rounded-3xl overflow-hidden border border-amber-500/30 shadow-2xl">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-right border-collapse">
+                        <thead>
+                            <tr class="bg-emerald-850 text-amber-300 border-b border-amber-500/30 text-base sm:text-lg">
+                                <th class="py-4 px-6 font-bold">دورانیہ / وقت</th>
+                                <th class="py-4 px-6 font-bold">تعلیمی و تربیتی سرگرمی</th>
+                                <th class="py-4 px-6 font-bold">متعلقہ شعبہ</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-emerald-800/80 text-emerald-50 text-sm sm:text-base">
+                            <tr class="hover:bg-emerald-800/40 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-amber-200 whitespace-nowrap">فجر تا اشراق</td>
+                                <td class="py-4 px-6">نمازِ فجر باجماعت، تلاوت اور صبح کا سبق (حفظ و ناظرہ)</td>
+                                <td class="py-4 px-6"><span class="bg-emerald-800 text-emerald-100 px-3 py-1 rounded-full text-xs">اقامتی طلباء</span></td>
+                            </tr>
+                            <tr class="hover:bg-emerald-800/40 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-amber-200 whitespace-nowrap">صبح 8:00 تا 11:30</td>
+                                <td class="py-4 px-6">باقاعدہ اسباق: درسِ نظامی، حفظ القرآن اور ناظرہ کلاسز</td>
+                                <td class="py-4 px-6"><span class="bg-amber-500/20 text-amber-300 px-3 py-1 rounded-full text-xs">تمام شعبہ جات</span></td>
+                            </tr>
+                            <tr class="hover:bg-emerald-800/40 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-amber-200 whitespace-nowrap">11:30 تا ظہر</td>
+                                <td class="py-4 px-6">عصری تعلیم (انگریزی، ریاضی، کمپیوٹر) و قیلولہ (رہائشی طلباء)</td>
+                                <td class="py-4 px-6"><span class="bg-emerald-800 text-emerald-100 px-3 py-1 rounded-full text-xs">حفظ و درسِ نظامی</span></td>
+                            </tr>
+                            <tr class="hover:bg-emerald-800/40 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-amber-200 whitespace-nowrap">ظہر تا عصر</td>
+                                <td class="py-4 px-6">نمازِ ظہر، دوپہر کا کھانا اور تکرار و مطالعہ</td>
+                                <td class="py-4 px-6"><span class="bg-emerald-800 text-emerald-100 px-3 py-1 rounded-full text-xs">کل وقتی طلباء</span></td>
+                            </tr>
+                            <tr class="hover:bg-emerald-800/40 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-amber-200 whitespace-nowrap">عصر تا مغرب</td>
+                                <td class="py-4 px-6">شام کی شفٹ: ناظرہ قرآن، تجوید اور شارٹ اسلامک کورسز</td>
+                                <td class="py-4 px-6"><span class="bg-amber-500/20 text-amber-300 px-3 py-1 rounded-full text-xs">اسکول طلباء و بالغان</span></td>
+                            </tr>
+                            <tr class="hover:bg-emerald-800/40 transition-colors">
+                                <td class="py-4 px-6 font-semibold text-amber-200 whitespace-nowrap">مغرب تا عشاء</td>
+                                <td class="py-4 px-6">منزل کی دہرائی، اخلاقی تربیتی نشست اور اگلے دن کی تیاری</td>
+                                <td class="py-4 px-6"><span class="bg-emerald-800 text-emerald-100 px-3 py-1 rounded-full text-xs">اقامتی طلباء</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Admission Form Section (آن لائن داخلہ فارم) -->
+    <section id="admission" class="py-20 bg-cream-50 border-t border-stone-200">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-12">
+                <span class="text-amber-700 font-bold text-sm bg-amber-100 px-4 py-1.5 rounded-full border border-amber-300">
+                    داخلہ برائے نئے تعلیمی سال
+                </span>
+                <h2 class="font-nastaliq text-3xl sm:text-4xl md:text-5xl font-bold text-emerald-950 mt-4">
+                    آن لائن داخلہ فارم
+                </h2>
+                <div class="gold-divider"></div>
+                <p class="text-stone-600 text-base sm:text-lg mt-3">
+                    ذیل میں دی گئی معلومات پُر کر کے اپنی درخواست جمع کروائیں۔ ادارے کا دفتر جلد آپ سے رابطہ کرے گا۔
+                </p>
+            </div>
+
+            <!-- Form Card -->
+            <div class="bg-white rounded-3xl shadow-xl border border-stone-200 overflow-hidden">
+                <div class="bg-emerald-850 px-6 sm:px-10 py-5 border-b-4 border-amber-500 flex items-center justify-between text-white">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-file-pen text-amber-400 text-xl"></i>
+                        <h3 class="font-bold text-lg sm:text-xl">کوائفِ طالب علم</h3>
+                    </div>
+                    <span class="text-xs sm:text-sm text-emerald-200">تمام خانے پُر کرنا ضروری ہیں</span>
+                </div>
+
+                <!-- Interactive Form -->
+                <form id="admission-form" class="p-6 sm:p-10 space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        
+                        <!-- Student Name -->
+                        <div>
+                            <label for="studentName" class="block text-sm font-bold text-stone-800 mb-2">
+                                طالب علم کا پورا نام <span class="text-red-600">*</span>
+                            </label>
+                            <div class="relative">
+                                <input type="text" id="studentName" name="studentName" required placeholder="مثلاً: محمد احمد"
+                                    class="w-full px-4 py-3.5 rounded-xl border border-stone-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition-all bg-cream-50/50">
+                            </div>
+                        </div>
+
+                        <!-- Father's Name -->
+                        <div>
+                            <label for="fatherName" class="block text-sm font-bold text-stone-800 mb-2">
+                                والد کا نام <span class="text-red-600">*</span>
+                            </label>
+                            <div class="relative">
+                                <input type="text" id="fatherName" name="fatherName" required placeholder="مثلاً: محمد اکرم"
+                                    class="w-full px-4 py-3.5 rounded-xl border border-stone-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition-all bg-cream-50/50">
+                            </div>
+                        </div>
+
+                        <!-- Age -->
+                        <div>
+                            <label for="studentAge" class="block text-sm font-bold text-stone-800 mb-2">
+                                طالب علم کی عمر (سالوں میں) <span class="text-red-600">*</span>
+                            </label>
+                            <input type="number" id="studentAge" name="studentAge" min="4" max="60" required placeholder="مثلاً: 10"
+                                class="w-full px-4 py-3.5 rounded-xl border border-stone-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition-all bg-cream-50/50">
+                        </div>
+
+                        <!-- Desired Course Dropdown -->
+                        <div>
+                            <label for="desiredCourse" class="block text-sm font-bold text-stone-800 mb-2">
+                                مطلوبہ شعبہ / کورس منتخب کریں <span class="text-red-600">*</span>
+                            </label>
+                            <select id="desiredCourse" name="desiredCourse" required
+                                class="w-full px-4 py-3.5 rounded-xl border border-stone-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition-all bg-cream-50/50">
+                                <option value="" disabled selected>-- شعبہ منتخب کریں --</option>
+                                <option value="شعبہ ناظرہ قرآن مجید">شعبہ ناظرہ قرآن مجید</option>
+                                <option value="شعبہ حفظ القرآن الکریم">شعبہ حفظ القرآن الکریم</option>
+                                <option value="شعبہ درسِ نظامی (عالم کورس)">شعبہ درسِ نظامی (عالم کورس)</option>
+                                <option value="شعبہ تجوید و قرات">شعبہ تجوید و قرات</option>
+                                <option value="عصری تعلیم (اسکول و کمپیوٹر)">عصری تعلیم (اسکول و کمپیوٹر)</option>
+                                <option value="شارٹ کورسز (برائے طلباء و بالغان)">شارٹ کورسز (برائے طلباء و بالغان)</option>
+                            </select>
+                        </div>
+
+                        <!-- Phone Number -->
+                        <div>
+                            <label for="phoneNumber" class="block text-sm font-bold text-stone-800 mb-2">
+                                والد / سرپرست کا موبائل نمبر <span class="text-red-600">*</span>
+                            </label>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="0300-1234567" dir="ltr"
+                                class="w-full px-4 py-3.5 rounded-xl border border-stone-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition-all bg-cream-50/50 text-right">
+                        </div>
+
+                        <!-- Residence Type -->
+                        <div>
+                            <label for="residenceType" class="block text-sm font-bold text-stone-800 mb-2">
+                                نوعیتِ داخلہ
+                            </label>
+                            <select id="residenceType" name="residenceType"
+                                class="w-full px-4 py-3.5 rounded-xl border border-stone-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition-all bg-cream-50/50">
+                                <option value="غیر اقامتی (روزانہ آمد و رفت)">غیر اقامتی (روزانہ آمد و رفت)</option>
+                                <option value="اقامتی (ہاسٹل / دارالاقامہ)">اقامتی (ہاسٹل / دارالاقامہ)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Full Address -->
+                    <div>
+                        <label for="address" class="block text-sm font-bold text-stone-800 mb-2">
+                            مکمل رہائشی پتہ <span class="text-red-600">*</span>
+                        </label>
+                        <textarea id="address" name="address" rows="3" required placeholder="مکان نمبر، گلی، محلہ، شہر کا نام درج کریں..."
+                            class="w-full px-4 py-3 rounded-xl border border-stone-300 focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/20 outline-none transition-all bg-cream-50/50"></textarea>
+                    </div>
+
+                    <!-- Error Message Box (Hidden by default) -->
+                    <div id="form-error" class="hidden p-4 rounded-xl bg-red-50 border border-red-200 text-red-700 text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        <span id="form-error-text">براہِ کرم تمام ضروری خانے درست طریقے سے پُر کریں۔</span>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="pt-2">
+                        <button type="submit" class="w-full bg-emerald-850 hover:bg-emerald-800 text-white font-bold text-lg py-4 px-8 rounded-2xl shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-3 border border-amber-400/40">
+                            <i class="fa-solid fa-paper-plane text-amber-400"></i>
+                            <span>داخلہ درخواست جمع کروائیں</span>
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Interactive Confirmation Receipt (Hidden until form submission) -->
+                <div id="admission-receipt" class="hidden p-6 sm:p-10 bg-emerald-50/60">
+                    <div class="max-w-xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border-2 border-emerald-700 shadow-lg text-center">
+                        <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center text-3xl mx-auto mb-4">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h3 class="font-nastaliq text-2xl sm:text-3xl font-bold text-emerald-950 mb-2">
+                            جزاک اللہ خیراً! آپ کی درخواست موصول ہو گئی ہے
+                        </h3>
+                        <p class="text-stone-600 text-sm sm:text-base mb-6">
+                            مدرسہ جامعہ اسلامیہ میں داخلے کے لیے آپ کی ابتدائی رجسٹریشن مکمل ہو چکی ہے۔ براہِ کرم اپنا حوالہ نمبر محفوظ کر لیں۔
+                        </p>
+
+                        <!-- Receipt Details Box -->
+                        <div class="bg-cream-50 rounded-2xl p-5 border border-stone-200 text-right space-y-3 mb-6">
+                            <div class="flex justify-between items-center pb-3 border-b border-stone-200">
+                                <span class="text-stone-500 text-sm">درخواست حوالہ نمبر:</span>
+                                <span id="receipt-ref" class="font-mono font-bold text-lg text-amber-700 bg-amber-50 px-3 py-1 rounded-lg border border-amber-300" dir="ltr">JI-2026-0000</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm sm:text-base">
+                                <span class="text-stone-500">طالب علم کا نام:</span>
+                                <span id="receipt-student" class="font-bold text-stone-900"></span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm sm:text-base">
+                                <span class="text-stone-500">والد کا نام:</span>
+                                <span id="receipt-father" class="font-bold text-stone-900"></span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm sm:text-base">
+                                <span class="text-stone-500">منتخب شعبہ:</span>
+                                <span id="receipt-course" class="font-bold text-emerald-800"></span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm sm:text-base">
+                                <span class="text-stone-500">رابطہ نمبر:</span>
+                                <span id="receipt-phone" class="font-bold text-stone-900" dir="ltr"></span>
+                            </div>
+                            <div class="pt-3 border-t border-stone-200 text-xs sm:text-sm text-emerald-900 bg-emerald-50/80 p-3 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-2">
+                                <span>مزید معلومات یا تصدیق کے لیے مہتمم جامعہ سے رابطہ کریں:</span>
+                                <a href="tel:+923234441887" dir="ltr" class="font-bold text-emerald-950 hover:text-amber-700 underline"><i class="fa-solid fa-phone ml-1 text-amber-600"></i> +92 323 4441887</a>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3 justify-center">
+                            <button type="button" onclick="copyReference()" class="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-emerald-950 font-bold px-5 py-3 rounded-xl transition-colors">
+                                <i class="fa-regular fa-copy"></i>
+                                <span id="copy-btn-text">حوالہ نمبر کاپی کریں</span>
+                            </button>
+                            <button type="button" onclick="resetAdmissionForm()" class="inline-flex items-center justify-center gap-2 bg-stone-200 hover:bg-stone-300 text-stone-800 font-semibold px-5 py-3 rounded-xl transition-colors">
+                                <i class="fa-solid fa-plus"></i>
+                                <span>نئی درخواست درج کریں</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section (رابطہ اور پتہ) -->
+    <footer id="contact" class="bg-emerald-950 text-emerald-100 border-t-4 border-amber-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+                
+                <!-- Column 1: About Madrasa -->
+                <div class="lg:col-span-1 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-900 text-amber-400 flex items-center justify-center border border-amber-500/40">
+                            <i class="fa-solid fa-mosque text-lg"></i>
+                        </div>
+                        <h3 class="font-nastaliq text-2xl font-bold text-white">مدرسہ جامعہ اسلامیہ</h3>
+                    </div>
+                    <p class="text-emerald-200/80 text-sm leading-relaxed">
+                        قرآن و سنت کی اشاعت، نئی نسل کی دینی و اخلاقی تربیت اور عصرِ حاضر کے تقاضوں کے مطابق معیاری تعلیم کا ایک معتبر مرکز۔
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div>
+                    <h4 class="text-amber-400 font-bold text-lg mb-4">اہم روابط</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#about" class="hover:text-amber-300 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-left text-xs text-amber-500"></i> ہمارے بارے میں</a></li>
+                        <li><a href="#departments" class="hover:text-amber-300 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-left text-xs text-amber-500"></i> شعبہ جات و نصاب</a></li>
+                        <li><a href="#features" class="hover:text-amber-300 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-left text-xs text-amber-500"></i> نمایاں خصوصیات</a></li>
+                        <li><a href="#timings" class="hover:text-amber-300 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-left text-xs text-amber-500"></i> روزانہ اوقاتِ کار</a></li>
+                        <li><a href="#admission" class="hover:text-amber-300 transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-left text-xs text-amber-500"></i> آن لائن داخلہ فارم</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact Info -->
+                <div>
+                    <h4 class="text-amber-400 font-bold text-lg mb-4">رابطہ کی تفصیلات</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-user-tie text-amber-400"></i>
+                            <span>مہتمم جامعہ: <strong class="text-white">حافظ مبشر حسین</strong></span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-amber-400 mt-1"></i>
+                            <span>نتھا سنگھ والا، بیدیاں روڈ، نواز شریف انٹرچینج رنگ روڈ، لاہور، پاکستان</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-amber-400"></i>
+                            <a href="tel:+923234441887" dir="ltr" class="hover:text-amber-300 transition-colors font-semibold text-white">+92 323 4441887</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-brands fa-whatsapp text-amber-400 text-base"></i>
+                            <a href="https://wa.me/923234441887" target="_blank" rel="noopener noreferrer" dir="ltr" class="hover:text-amber-300 transition-colors font-semibold text-white">+92 323 4441887</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-amber-400"></i>
+                            <span dir="ltr">info@jamiaislamia.edu.pk</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Prayer & Office Timings -->
+                <div>
+                    <h4 class="text-amber-400 font-bold text-lg mb-4">اوقاتِ ملاقات و نماز</h4>
+                    <div class="bg-emerald-900/70 rounded-2xl p-4 border border-emerald-800 space-y-2.5 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-emerald-200">دفترِ داخلہ:</span>
+                            <span class="font-semibold text-white">صبح 8:00 تا شام 5:00</span>
+                        </div>
+                        <div class="flex justify-between border-t border-emerald-800 pt-2">
+                            <span class="text-emerald-200">ہفتہ وار تعطیل:</span>
+                            <span class="font-semibold text-amber-300">جمعۃ المبارک</span>
+                        </div>
+                        <div class="flex justify-between border-t border-emerald-800 pt-2">
+                            <span class="text-emerald-200">خطبہ جمعہ:</span>
+                            <span class="font-semibold text-white">دوپہر 1:15 بجے</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Copyright Bottom Bar -->
+            <div class="mt-12 pt-8 border-t border-emerald-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs sm:text-sm text-emerald-300/80 text-center">
+                <p>© 2026 مدرسہ جامعہ اسلامیہ۔ جملہ حقوق محفوظ ہیں۔</p>
+                <p>علمِ دین کی خدمت ہمارا عزم ہے</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick Call & WhatsApp Buttons -->
+    <div class="fixed bottom-5 left-5 z-50 flex flex-col gap-3">
+        <a href="https://wa.me/923234441887" target="_blank" rel="noopener noreferrer" aria-label="واٹس ایپ پر رابطہ کریں" title="واٹس ایپ: +92 323 4441887"
+            class="w-13 h-13 p-3.5 rounded-full bg-green-600 hover:bg-green-700 text-white shadow-xl hover:shadow-2xl transition-all transform hover:scale-105 flex items-center justify-center border-2 border-white">
+            <i class="fa-brands fa-whatsapp text-2xl"></i>
+        </a>
+        <a href="tel:+923234441887" aria-label="براہِ راست کال کریں" title="کال کریں: +92 323 4441887"
+            class="w-13 h-13 p-3.5 rounded-full bg-emerald-850 hover:bg-emerald-800 text-amber-400 shadow-xl hover:shadow-2xl transition-all transform hover:scale-105 flex items-center justify-center border-2 border-amber-400">
+            <i class="fa-solid fa-phone text-xl"></i>
+        </a>
+    </div>
+
+    <!-- JavaScript for Interactive Features -->
+    <script>
+        // Mobile Menu Toggle Logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Pre-select course in dropdown when clicking "داخلہ لیں" on a department card
+        function selectCourse(courseName) {
+            const courseSelect = document.getElementById('desiredCourse');
+            if (courseSelect) {
+                courseSelect.value = courseName;
+            }
+        }
+
+        // Admission Form Submission & Receipt Generation
+        const admissionForm = document.getElementById('admission-form');
+        const admissionReceipt = document.getElementById('admission-receipt');
+        const formError = document.getElementById('form-error');
+
+        admissionForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            try {
+                const studentName = document.getElementById('studentName').value.trim();
+                const fatherName = document.getElementById('fatherName').value.trim();
+                const studentAge = document.getElementById('studentAge').value.trim();
+                const desiredCourse = document.getElementById('desiredCourse').value;
+                const phoneNumber = document.getElementById('phoneNumber').value.trim();
+                const address = document.getElementById('address').value.trim();
+
+                // Validation
+                if (!studentName || !fatherName || !studentAge || !desiredCourse || !phoneNumber || !address) {
+                    formError.classList.remove('hidden');
+                    return;
+                }
+
+                formError.classList.add('hidden');
+
+                // Generate a unique Reference Number (e.g., JI-2026-4829)
+                const randomNum = Math.floor(1000 + Math.random() * 9000);
+                const refNumber = `JI-2026-${randomNum}`;
+
+                // Populate Receipt
+                document.getElementById('receipt-ref').textContent = refNumber;
+                document.getElementById('receipt-student').textContent = studentName;
+                document.getElementById('receipt-father').textContent = fatherName;
+                document.getElementById('receipt-course').textContent = desiredCourse;
+                document.getElementById('receipt-phone').textContent = phoneNumber;
+
+                // Switch view from Form to Confirmation Receipt
+                admissionForm.classList.add('hidden');
+                admissionReceipt.classList.remove('hidden');
+                admissionReceipt.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            } catch (error) {
+                console.error("Form submission error:", error);
+                formError.classList.remove('hidden');
+            }
+        });
+
+        // Copy Reference Number to Clipboard
+        function copyReference() {
+            const refText = document.getElementById('receipt-ref').textContent;
+            const copyBtnText = document.getElementById('copy-btn-text');
+            
+            const tempInput = document.createElement('input');
+            tempInput.value = refText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            copyBtnText.textContent = 'کاپی ہو گیا!';
+            setTimeout(() => {
+                copyBtnText.textContent = 'حوالہ نمبر کاپی کریں';
+            }, 2500);
+        }
+
+        // Reset Form to submit another application
+        function resetAdmissionForm() {
+            admissionForm.reset();
+            admissionReceipt.classList.add('hidden');
+            admissionForm.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
